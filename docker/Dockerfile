@@ -2,7 +2,7 @@ FROM fedora:45
 
 RUN dnf clean all
 RUN dnf update -y
-RUN dnf install ImageMagick openjpeg-tools java-25-openjdk less nano curl -y
+RUN dnf install ImageMagick openjpeg-tools java-25-openjdk perl-Image-ExifTool less nano curl -y
 
 ARG workdir=/binaryConverter
 
